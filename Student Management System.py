@@ -145,7 +145,7 @@ while True:
 
             print(f"\nTotal Students : {len(students)}")
 
-    # Exit the program
+    
     elif choice == 6:
 
         print("\n🙏 Thank You for Using Student Management System.")
