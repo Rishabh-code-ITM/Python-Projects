@@ -90,12 +90,12 @@ if user_pin == PIN:
             print("Have a Nice Day 😊")
             break
 
-        # Invalid choice
+        
         else:
 
             print("❌ Invalid Choice. Please select between 1 and 4.")
 
-# Wrong PIN
+
 else:
 
     print("\n❌ Incorrect PIN.")
