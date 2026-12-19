@@ -1,8 +1,6 @@
 # Project Name : Student Management System
 # Created By : Rishabh Kumar
 # Language : Python
-# Description : This program allows the user to
-# add, search, update, delete and display student records.
 
 # Store student data in a dictionary
 students = {
