@@ -1,9 +1,7 @@
 # Project Name : Password Retry System
 # Created By : Rishabh Kumar
 # Language : Python
-# Description : This program allows the user
-# to enter the correct password.
-# The user gets only 3 attempts.
+
 
 # Store the correct password
 correct_password = "python123"
